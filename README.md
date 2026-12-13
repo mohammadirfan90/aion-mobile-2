@@ -157,15 +157,6 @@ src/
 
 ---
 
-## Team
-
-| Person | Owns |
-| :--- | :--- |
-| **Irfan** | Home, Explore, My Learning, course detail and curriculum, the lesson player, notes, AI summary, quiz, assignment and AI tutor (S07–S17); API client, Supabase setup, builds and release |
-| **Maria** | Sign-up and login flows, lesson comments, community forum, support tickets, profile, settings, certificates and verification (S01–S06, S18–S29); media upload helper |
-
----
-
 ## Docs
 
 - [`docs/CONTEXT.md`](docs/CONTEXT.md): what the project is, constraints and the decision log
